@@ -1,15 +1,18 @@
 # AI Command Cheat Sheet
 
-A reference of reusable commands and the instruction each command represents.
+A reference of reusable prompt shortcuts and the instruction each shortcut represents. These are custom prompts to type with your topic or context, not built-in application commands.
 
 ## Contents
 
 | Category | What it covers |
 |---|---|
 | [Learning & Understanding](#learning--understanding) | Simple explanations, summaries, examples and analysis. |
+| [Learning Techniques](#learning-techniques) | Prerequisites, mental models, teach-back and spaced revision. |
 | [Visual Learning & Diagrams](#visual-learning--diagrams) | Mind maps, diagrams, process flows and visual explanations. |
 | [Exam Preparation & Revision](#exam-preparation--revision) | Flashcards, quizzes, revision notes and practice tests. |
 | [Interview Preparation](#interview-preparation) | Interview answers, scenarios, coding and system design. |
+| [Interview Practice](#interview-practice) | Answer feedback, STAR stories, trade-offs and evaluation. |
+| [Code & Debugging](#code--debugging) | Debugging, tracing, code review, refactoring and testing. |
 | [Comparison & Technical Analysis](#comparison--technical-analysis) | Differences, trade-offs, decisions, optimization and security. |
 | [Image Generation](#image-generation) | Visual study aids, diagrams and topic illustrations. |
 
@@ -29,6 +32,16 @@ A reference of reusable commands and the instruction each command represents.
 | `/example` | Provide a simple, practical example of the topic. |
 | `/realworld` | Explain how the topic is used in real-world projects. |
 | `/why` | Explain the problem this topic solves and why it is needed. |
+
+
+## Learning Techniques
+
+| Command | AI instruction |
+|---|---|
+| `/prerequisites` | List what I should understand first, and briefly explain any missing prerequisite concepts. |
+| `/mentalmodel` | Build an intuitive mental model of the topic, then connect it to the technical explanation. |
+| `/teachback` | Ask me to explain the concept in my own words, then identify gaps and correct misunderstandings. |
+| `/spacedrevision` | Create a practical spaced-revision plan with what to revisit and when. |
 
 ## Visual Learning & Diagrams
 
@@ -75,6 +88,16 @@ A reference of reusable commands and the instruction each command represents.
 | `/systemdesign` | Explain a system design with architecture, trade-offs, and scalability. |
 | `/projectanswer` | Frame the topic as a practical answer based on project experience. |
 
+
+## Interview Practice
+
+| Command | AI instruction |
+|---|---|
+| `/reviewanswer` | Review my interview answer, score its technical accuracy and clarity, identify gaps, and show an improved answer. |
+| `/star` | Turn my real project experience into a concise interview response using the Situation, Task, Action and Result format. Do not invent experience or results. |
+| `/tradeoff` | Explain the engineering trade-offs between approaches, including when each is appropriate. |
+| `/evaluate` | Evaluate my explanation, code or design against senior-level expectations and give a score with specific improvement areas. |
+
 ## Comparison & Technical Analysis
 
 | Command | AI instruction |
@@ -87,6 +110,20 @@ A reference of reusable commands and the instruction each command represents.
 | `/decision` | Recommend the best approach and briefly justify the choice. |
 | `/optimization` | Suggest performance improvements and optimization techniques. |
 | `/security` | Explain security risks, mitigations, and best practices. |
+
+
+## Code & Debugging
+
+| Command | AI instruction |
+|---|---|
+| `/debug` | Diagnose the provided error, code or logs. Explain the likely root cause, how to confirm it, and the smallest safe fix. |
+| `/trace` | Trace the code step by step, showing important variable values, branches, function calls and return values. |
+| `/explaincode` | Walk through the supplied code block by block and explain its purpose, inputs, outputs and dependencies. |
+| `/codereview` | Review code for correctness, readability, maintainability, performance and security; prioritize actionable findings. |
+| `/refactor` | Refactor the supplied code while preserving its behaviour. Explain the changes and any trade-offs. |
+| `/testcases` | Create test cases for normal, boundary, edge and invalid inputs, with expected results. |
+| `/edgecases` | Identify overlooked edge cases and explain how the implementation should handle each one. |
+| `/complexity` | Analyze time and space complexity, explain the reasoning, and identify possible bottlenecks. |
 
 ## Image Generation
 
